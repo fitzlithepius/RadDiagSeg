@@ -1,0 +1,28 @@
+[
+  {  "id": "1",
+    "question": "<img> What is the main organ in the image?",
+    "answer": "Lung.",
+    "image_path": "/BoKelvin___slake/imgs/xmlab103/source.jpg",
+    "seg_path": []
+  },
+  {  "id": "2",
+  "question": "<img> Is the lung healthy?",
+  "answer": "No.",
+  "image_path": "/BoKelvin___slake/imgs/xmlab103/source.jpg",
+  "seg_path": []
+},
+  {
+      "id": "3",
+    "question": "<img> Where is/are the abnormality located?",
+    "answer": "Center",
+    "image_path": "/BoKelvin___slake/imgs/xmlab124/source.jpg",
+    "seg_path": []
+  },
+  {
+    "number": "4",
+    "question": "<img>\nCan you observe any abnormality in the image? Answer with yes or no.\n2. If yes, what is the diagnosis? Options are COVID and non-COVID infection. \n3. If yes, please provide segmentation masks of the organ and abnormality.",
+    "answer": "1. Yes\n2. COVID-19 infection\n3. Segmentation masks:\n- Lung: <seg>\n- infection: <seg>",
+    "image_path": "/COVID-QUEX/Infection Segmentation Data/Infection Segmentation Data/Test/COVID-19/images/covid_1583.png",
+    "seg_path": ["/COVID-QUEX/Infection Segmentation Data/Infection Segmentation Data/Test/COVID-19/lung masks/covid_1583.png", "/COVID-QUEX/Infection Segmentation Data/Infection Segmentation Data/Test/COVID-19/infection masks/covid_1583.png"]
+    }
+]

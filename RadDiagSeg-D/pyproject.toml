@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "RadDiagSeg-D"
+version = "0.1.0"
+description = "A complex VQA-Seg dataset for medical domain VLMs"
+authors = ["Authors of RadDiagSeg"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+torch = "*"
+datasets = "*"
+Pillow = "*"
+matplotlib = "*"
+plotly = "*"
+pydicom = "*"
+pylibjpeg-libjpeg = "*"
+jsonschema = "*"
+pylibjpeg = "*"
+medmnist = "*"
+gdown = "*"
+kaggle = "^1.6.17"
+numpy = "1.26.4"
+nibabel = "^5.3.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
