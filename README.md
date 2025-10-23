@@ -1,4 +1,4 @@
-# Anonymous Submission *RadDiagSeg* - Model, Dataset, and Evaluation Tool
+# Submission *RadDiagSeg* - Model, Dataset, and Evaluation Tool
 This repository contains the **model**, **dataset**, and **evaluation tool** used in our submission to *ISBI*. 
 
 ## Repository Structure
